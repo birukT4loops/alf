@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Playfair_Display, Open_Sans, Cormorant_Garamond } from "next/font/google";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
+import OakridgeChat from "./components/OakridgeChat";
 import "./globals.css";
 
 const playfair = Playfair_Display({
@@ -44,6 +45,7 @@ export default function RootLayout({
         <Navbar />
         <main className="flex flex-col flex-1">{children}</main>
         <Footer />
+        <OakridgeChat />
       </body>
     </html>
   );
